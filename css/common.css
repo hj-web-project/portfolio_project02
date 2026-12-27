@@ -812,6 +812,7 @@ background:#000;}
 .project-list-contents-wr .project-list-ul .project-list-li:nth-child(4n){border-right:1px solid transparent;}
 .project-list-contents-wr .project-list-ul .project-list-li:last-child{border-bottom:0;}
 .project-list-contents-wr .project-list-ul .project-list-li:nth-last-of-type(2) {border-bottom:0;}
+.project-list-contents-wr .project-list-ul .project-list-li:nth-last-of-type(3){border-bottom:0;}
 .project-list-contents-wr .project-list-ul .project-list-li .tx-box{padding:16px; border-top:1px solid #000; }
 .project-list-contents-wr .project-list-ul .project-list-li .tx-box .tx{ font-size:16px; color:#191919; display:flex; align-items:center; gap:6px; font-family:"Pretendard", sans-serif;}
 .project-list-contents-wr .project-list-ul .project-list-li .tx-box .tx .line{display:inline-block; width:1px; height:12px; background:#ddd;}
